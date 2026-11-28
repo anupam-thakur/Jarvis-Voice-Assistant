@@ -48,7 +48,6 @@ First say **Jarvis**, then try:
 - `play kesariya`
 
 ## Maintainer
-**Anupam Thakur** — project setup, maintenance, and further customization.
+**Anupam Thakur** — project development and maintenance
 
-## Original attribution
-This project archive contained an MIT license and README crediting **Nikhil Kanojia**. The original copyright and license notice are retained in `LICENSE`; this README identifies Anupam Thakur as the maintainer, not as the original sole author.
+
